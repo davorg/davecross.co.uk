@@ -86,6 +86,8 @@ be useful, then maybe you'd like to
 [sponsor me](https://github.com/sponsors/davorg) to do more of that kind
 of work.
 
+* Or maybe, you just want to [buy me a coffee](https://ko-fi.com/davorg)
+
 ## Contact
 
 If there's any way you think I could be useful to you (or if you just want
