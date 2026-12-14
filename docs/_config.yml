@@ -21,9 +21,6 @@ atom_feed:
 
 footer:
   links:
-    - label: "Feed"
-      url: "https://davorg.theplanetarium.org/atom.xml"
-      icon: "fa-solid fa-rss"
     - label: "Contact"
       url: "/contact/"
       icon: "fa-solid fa-pen"

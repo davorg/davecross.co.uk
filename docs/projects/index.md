@@ -36,11 +36,14 @@ process of expanding those ideas to cover other technologies at
 a tool that aggregates web feeds to create web sites. Sites like this were
 really popular fifteen years ago (ask your parents :-)). We used to call
 them "planets" (after the apparently now defunct Python software that
-started the trend). I also run
-[The Planetarium](https://theplanetarium.org/) which showcases some of the
-planets that I've built (and didn't my life get easier when I worked out
+started the trend). I used to run
+[The Planetarium](https://theplanetarium.org/), where I collected some of
+the planets I'd built. And didn't my life get easier when I worked out
 [how to use GitHub Actions](https://dev.to/davorg/github-actions-for-semi-static-web-sites-597g)
-to automate building those sites on a schedule).
+to rebuild them on a schedule!
+
+I closed The Planetarium in December 2026, but
+[Planet Perl](https://planet.perlhacks.com/) is still going strong.
 
 ### Tower Bridge Data
 
