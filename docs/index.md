@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const brandColour = "#2F7D95";
 
   try {
-    const response = await fetch("https://davorg.theplanetarium.org/feeds.json");
+    const response = await fetch("https://data.davorg.dev/feeds.json");
     const data = await response.json();
 
     const ul = document.createElement("ul");

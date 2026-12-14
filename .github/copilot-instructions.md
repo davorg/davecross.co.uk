@@ -196,4 +196,4 @@ To validate changes:
 - **Remote theme dependency:** The Minimal Mistakes theme is fetched at build time from GitHub. Build failures may occasionally occur due to network issues or upstream theme changes. If the build fails unexpectedly, check whether the remote theme is accessible.
 - **Perl feed script dependencies:** The `bin/makefeed` script requires Perl CPAN modules that may not be installed by default. Install them with `cpan XML::Feed Text::Markdown DateTime::Format::Strptime`.
 - **Jekyll source directory:** The Jekyll site root is `docs/`, not the repository root. Always pass `--source docs` when running Jekyll commands locally, or `cd docs` first. GitHub Pages is configured to use the `docs/` folder as the source.
-- **Dynamic content on homepage:** The homepage loads recent writing from `https://davorg.theplanetarium.org/feeds.json` via JavaScript at runtime. This is external to the repository and cannot be edited here.
+- **Dynamic content on homepage:** The homepage loads recent writing from `https://data.davorg.dev/feeds.json` via JavaScript at runtime. This is external to the repository and cannot be edited here.
