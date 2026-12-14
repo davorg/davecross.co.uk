@@ -34,7 +34,7 @@ process of expanding those ideas to cover other technologies at
 
 [Perlanet](https://metacpan.org/pod/distribution/Perlanet/bin/perlanet) is
 a tool that aggregates web feeds to create web sites. Sites like this were
-really popular fifteen years ago (ask your parents :-)). We used to call
+really popular fifteen years ago (ask your parents 🙂). We used to call
 them "planets" (after the apparently now defunct Python software that
 started the trend). I used to run
 [The Planetarium](https://theplanetarium.org/), where I collected some of
