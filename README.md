@@ -1,9 +1,10 @@
 # davecross.co.uk
 
 This repository contains [Dave Cross's personal website](https://davecross.co.uk/).
-Jekyll renders Markdown and Liquid under `docs/` using the Minimal Mistakes
-remote theme. GitHub Pages serves the generated site. Features such as Recent
-Writing and the contact form call external services from the browser.
+Jekyll renders Markdown and Liquid under `docs/` using
+[Minimal Improvements](https://github.com/davorg/minimal-improvements), Dave's
+fork of Minimal Mistakes. GitHub Pages serves the generated site. Recent Writing
+and the contact form call external services from the browser.
 
 ## Build and preview
 
@@ -18,11 +19,12 @@ bundle exec jekyll serve --source docs --livereload
 
 The build writes to the repository-root `_site/` directory. Preview at
 `http://localhost:4000/`. Restart the preview server after changing
-`docs/_config.yml`. The build downloads `mmistakes/minimal-mistakes` from GitHub.
+`docs/_config.yml`. The build downloads the Minimal Improvements release
+pinned in `remote_theme` from GitHub.
 If the build stops at `Remote Theme`, check access to `codeload.github.com`.
-The theme has no pinned revision, so its templates and Sass can change between
-builds even with the same gem lockfile. Dart Sass may emit deprecation warnings
-from the imports and theme code on a successful local build.
+To upgrade the theme, update the release tag in `remote_theme` and preview the
+shared layouts. Dart Sass may emit deprecation warnings from the imports and
+theme code on a successful local build.
 
 When changing Ruby dependencies, update [`Gemfile`](Gemfile) and commit the
 corresponding lockfile changes. GitHub Pages uses its hosted Jekyll environment,
@@ -53,9 +55,12 @@ the new page's `redirect_from` front matter and check the old URL after the buil
 
 Site configuration, including metadata, default images, analytics and footer
 links, lives in [`docs/_config.yml`](docs/_config.yml).
-[`docs/_includes/`](docs/_includes) holds shared Liquid fragments and theme
-overrides. [`docs/assets/css/main.scss`](docs/assets/css/main.scss) imports the
-theme and adds site-wide styles. Jekyll compiles it to
+[`docs/_includes/`](docs/_includes) holds shared Liquid fragments.
+[`footer/custom.html`](docs/_includes/footer/custom.html) adds the newsletter
+signup and legal notice before the theme's footer links.
+[`docs/assets/css/main.scss`](docs/assets/css/main.scss) imports the theme and
+adds site-wide styles. The fork retains the `minimal-mistakes` names for its
+Sass imports and skin setting. Jekyll compiles the stylesheet to
 `/assets/css/main.css`. Place published site images under [`docs/img/`](docs/img).
 
 ## Browser integrations
@@ -65,7 +70,7 @@ theme and adds site-wide styles. Jekyll compiles it to
 | Recent Writing | The homepage fetches `https://data.davorg.dev/feeds.json` in the browser. It expects an array with `title`, `link`, `source_name`, and `source_url` on each item. Check the browser's network panel for errors and CORS when the list fails to load. |
 | Contact | The form posts directly to Formspree. Check rendering and field validation locally. Use a mocked response for success and error checks to avoid sending a real message. |
 | Books | The Amazon button uses an ASIN and gets its destination from the CDN-hosted Amazon Store script. Leanpub and Gumroad buttons use direct links. Check cover images and the rendered destinations in a browser. |
-| Newsletter | The navigation link is configured in `navigation.yml`. The homepage and footer use [`newsletter-signup.html`](docs/_includes/newsletter-signup.html) with distinct UTM campaigns. The homepage's `newsletter-prominent-page` class hides its footer copy through the Sass rules. Check all three placements if the destination changes. |
+| Newsletter | The navigation link is configured in `navigation.yml`. The homepage and footer use [`newsletter-signup.html`](docs/_includes/newsletter-signup.html) with distinct UTM campaigns. The footer hook skips the signup on pages with the `newsletter-prominent-page` class. Check all three placements if the destination changes. |
 | Analytics | The theme reads `analytics.provider` and `analytics.google.tracking_id` from `docs/_config.yml`. When changing tracking, build with `JEKYLL_ENV=production bundle exec jekyll build --source docs` and inspect the generated HTML. |
 
 ## Regenerate feeds and logos
