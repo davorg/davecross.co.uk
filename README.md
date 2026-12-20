@@ -1,6 +1,6 @@
 # davecross.co.uk
 
-This repository contains [Dave Cross's personal website](https://davecross.co.uk/).
+This repository contains [Dave Cross's business website](https://davecross.co.uk/).
 Jekyll renders Markdown and Liquid under `docs/` using
 [Minimal Improvements](https://github.com/davorg/minimal-improvements), Dave's
 fork of Minimal Mistakes. GitHub Pages serves the generated site. Recent Writing
