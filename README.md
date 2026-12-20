@@ -57,7 +57,8 @@ Site configuration, including metadata, default images, analytics and footer
 links, lives in [`docs/_config.yml`](docs/_config.yml).
 [`docs/_includes/`](docs/_includes) holds shared Liquid fragments.
 [`footer/custom.html`](docs/_includes/footer/custom.html) adds the newsletter
-signup and legal notice before the theme's footer links.
+signup. The theme renders the legal notice from `footer.notice` in
+`docs/_config.yml`.
 [`docs/assets/css/main.scss`](docs/assets/css/main.scss) imports the theme and
 adds site-wide styles. The fork retains the `minimal-mistakes` names for its
 Sass imports and skin setting. Jekyll compiles the stylesheet to

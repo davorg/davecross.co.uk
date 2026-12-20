@@ -1,7 +1,7 @@
 title: Dave Cross
 locale: en_GB
 description: Web Development and CI/CD Engineer · Author / Publisher · Digital Mentor
-remote_theme: davorg/minimal-improvements@v0.6.0
+remote_theme: davorg/minimal-improvements@v0.6.1
 plugins:
   - jekyll-include-cache
   - jekyll-remote-theme
@@ -20,6 +20,9 @@ atom_feed:
   hide: true
 
 footer:
+  notice:
+    content: "Dave Cross Consultancy is a trading name of Magnum Solutions Ltd"
+    placement: before_links
   links:
     - label: "Contact"
       url: "/contact/"
