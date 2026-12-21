@@ -1,7 +1,7 @@
 title: Dave Cross
 locale: en_GB
 description: Web Development and CI/CD Engineer · Author / Publisher · Digital Mentor
-remote_theme: davorg/minimal-improvements@v0.6.1
+remote_theme: davorg/minimal-improvements@v1.0.0
 plugins:
   - jekyll-include-cache
   - jekyll-remote-theme
