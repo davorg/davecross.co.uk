@@ -59,9 +59,9 @@ links, lives in [`docs/_config.yml`](docs/_config.yml).
 [`footer/custom.html`](docs/_includes/footer/custom.html) adds the newsletter
 signup. The theme renders the legal notice from `footer.notice` in
 `docs/_config.yml`.
-[`docs/assets/css/main.scss`](docs/assets/css/main.scss) imports the theme and
-adds site-wide styles. The fork retains the `minimal-mistakes` names for its
-Sass imports and skin setting. Jekyll compiles the stylesheet to
+The theme is pinned to v1.0.0 and owns the main stylesheet. Site-wide rules live
+in [`docs/_sass/minimal-improvements/_custom.scss`](docs/_sass/minimal-improvements/_custom.scss),
+loaded after the selected skin and theme styles. Jekyll compiles the result to
 `/assets/css/main.css`. Place published site images under [`docs/img/`](docs/img).
 
 ## Browser integrations
